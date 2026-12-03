@@ -46,13 +46,15 @@ Cada usuario contiene los siguientes campos:
 ### Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone git clone https://github.com/AdrianGarciaMesa/user-api.git
 cd user-api
 ```
 
 ### Configuración
 
-Configurar las variables de entorno necesarias en el archivo `.env`, siguiendo las variables utilizadas por el proyecto. No compartir credenciales reales.
+Crear un archivo `.env` en la raíz del proyecto tomando como referencia `.env.example`.
+
+Modificar las credenciales según el entorno. No compartir ni subir el archivo `.env` a GitHub.
 
 ### Iniciar el proyecto
 
